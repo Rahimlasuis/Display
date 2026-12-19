@@ -34,18 +34,43 @@
 
 **2h**
 
-So this journal might look very unrelated to my entry 1. I was a bit confused on how the guide was meant to work. I went ahead to work with Ki Cad even though my idea did not require a PCB design. So after i spoke to someone from half-life channel I was able to figure myself out. For this session i worked on Drawing diagrams of the OLED matrix display and figuring out how they work alongside an Arduino uno with limited pins. The row and column led and pins were really confusing but thinking about matrix made it so much clearer. I also had to watch several YouTube shorts and some very short tutorial to figure out how the led matrix displayed what it is meant to display. Here's a link of one of the short videos that got me on track
+So this journal might look very unrelated to my entry 1. I was a bit confused on how the guide was meant to work. I went ahead to work with Ki Cad even though my idea did not require a PCB design. So after i spoke to someone from half-life channel I was able to figure myself out. For this session i worked on Drawing diagrams of the OLED matrix display and figuring out how they work alongside an Arduino uno with limited pins. The row and column led and pins were really confusing but thinking about matrix made it so much clearer. I also had to watch several YouTube shorts and some very short tutorial to figure out how the led matrix displayed what it is meant to display. Here's a link of one of the short videos that got me on track   
 https://youtu.be/G4lIo-MRSiY?si=6yLjz45UZn18TJv0
 
 ![journal1](https://halflife.hackclub-assets.com/sessions/wYROsEijh5KQrlwBdavAONDrVHXiispr/41504cefe6a4f131897f7cb0468f0d9a87dac416c119fb86edc8666c3ba11cc8.jpg)
 
+
+
+
+
+
 ![397b4178-b0e0-4d3d-af6b-bf0acb03aa42](https://halflife.hackclub-assets.com/sessions/wYROsEijh5KQrlwBdavAONDrVHXiispr/f39c6386f94bd14406ecf6b92d6a22b352fbcc32fddbd2ba369c5d74d393668b.jpg)
+
+
+
+
+
+
 
 ![c3087aa7-32ff-4d43-8deb-e8d2f5ee7f3e](https://halflife.hackclub-assets.com/sessions/wYROsEijh5KQrlwBdavAONDrVHXiispr/98dd3e235bffa1a06358f534f8c11712ddc1fc48643643188103b0b7996d794b.jpg)
 
+
+
+
+
+
 ![df41a482-e598-4077-9f45-47e4367d9e13](https://halflife.hackclub-assets.com/sessions/wYROsEijh5KQrlwBdavAONDrVHXiispr/eb9e0ca45f56d1ef95d1ae0bf5013e2af93f00906b14e67ecfd561b2f15d4bb7.jpg)
 
+
+
+
 ![120acb7b-6532-4fd0-8f33-667bbb843574](https://halflife.hackclub-assets.com/sessions/wYROsEijh5KQrlwBdavAONDrVHXiispr/03f40ab7c192d0459aa1866e89c7f7c189a7e150401b05434a20bf451ac52f60.jpg)
+
+
+
+
+
+
 
 ![e385ba35-b4d5-4c1f-926b-dbbfb6341e8c](https://halflife.hackclub-assets.com/sessions/wYROsEijh5KQrlwBdavAONDrVHXiispr/e8cd175b975e9749c3acaf10e6788bc0af6c14f6b45bf858083092074aab73b5.jpg)
 
@@ -57,11 +82,24 @@ So basically for this session I designed or rather I traced all the symbols and 
 Y=yes, N=no,
 Also shapes Triangle, square, I tried a circle but it ended up more of a Rhombus, and also a Plus shape. And lastly a few numbers too
 
+
+
+
+
 ![7115cbf1-fa73-4820-958d-872ccb98aaa1](https://halflife.hackclub-assets.com/sessions/wYROsEijh5KQrlwBdavAONDrVHXiispr/40072ca31bcbfa8c451c1bdb42087617ca2b7fc3776c624c32ee0115f1e6da5b.jpg)
+
+
 
 ![f931a435-57d7-4b06-a888-fa2ec194ddcd](https://halflife.hackclub-assets.com/sessions/wYROsEijh5KQrlwBdavAONDrVHXiispr/854df4ac4082359cf14821a8db38de4c33c1db04564037a48f4291741bd16d10.jpg)
 
+
+
+
 ![d2aa4c0f-e164-48ce-9fb3-883817fd2b40](https://halflife.hackclub-assets.com/sessions/wYROsEijh5KQrlwBdavAONDrVHXiispr/3854c8ff671a577ab64f562a072a08e0e40925dd4c5d97b1cc2bf64267018d58.jpg)
+
+
+
+
 
 ![e5da31e9-0698-4c09-848b-1a546107f55d](https://halflife.hackclub-assets.com/sessions/wYROsEijh5KQrlwBdavAONDrVHXiispr/527ed2747586eb791c083a9178c5e06a0effd35e89681780c7a53046b4d3f48f.jpg)
 

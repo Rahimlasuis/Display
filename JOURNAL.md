@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 4 | Tier 1 | 10.27h | 7 |
+| Week 4 | Tier 1 | 9.5h | 7 |
 
 ## Contents
 
@@ -129,6 +129,8 @@ Work session
 
 ### 2026-12-20: Work session
 
-**1.8h**
+**1.03h**
 
-[Timelapse](https://lookout.hackclub.com/api/media/5967a5b8-2402-4f37-9124-3c99ff704d61/video.mp4)
+Work session
+
+[Timelapse](https://lookout.hackclub.com/api/media/0fc19f44-f117-481e-bd6f-0cd347570482/video.mp4)

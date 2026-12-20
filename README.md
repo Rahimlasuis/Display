@@ -28,3 +28,5 @@ Other buttons will be added to display random numbers, shapes, and signs.
 
 You can click on this link to try the stimulation yourself.<br>
 https://wokwi.com/projects/479857786576431105
+
+They are 4 buttons in total. one for Y or N., one for shapes, one for arrows and the last one for Dice options incase you want to play a dice game and don't actually have a dice lol.

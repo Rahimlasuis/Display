@@ -8,6 +8,7 @@ const int BUTTON_PIN_2 = 3;
 const int BUTTON_PIN_3 = 4; 
 const int BUTTON_PIN_4 = 5; 
 
+
 void setup() {
   lc.shutdown(0, false);     
   lc.setIntensity(0, 8);       
@@ -81,6 +82,7 @@ void drawTri() {
   lc.setLed(0, 5, 7, true);
   lc.setLed(0, 4, 7, true);
   lc.setLed(0, 3, 7, true);
+  
   lc.setLed(0, 2, 7, true);
   lc.setLed(0, 1, 7, true);
   lc.setLed(0, 0, 7, true);
@@ -194,6 +196,7 @@ void drawArrowLeft() {
   lc.setLed(0, 3, 0, true);
   lc.setLed(0, 4, 0, true);
   lc.setLed(0, 2, 1, true);
+  
   lc.setLed(0, 5, 1, true);
   lc.setLed(0, 1, 2, true);
   lc.setLed(0, 6, 2, true);

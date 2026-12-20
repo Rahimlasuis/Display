@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 4 | Tier 1 | 10.27h | 6 |
+| Week 4 | Tier 1 | 8.47h | 6 |
 
 ## Contents
 
@@ -120,8 +120,8 @@ Also shapes Triangle, square, I tried a circle but it ended up more of a Rhombus
 
 ### 2026-12-20: Work session
 
-**2.82h**
+**1.02h**
+
+Work session
 
 [Timelapse](https://lookout.hackclub.com/api/media/18a6a4ce-bbbf-4bfd-baef-ad32d72f67e4/video.mp4)
-
-[Timelapse](https://lookout.hackclub.com/api/media/5967a5b8-2402-4f37-9124-3c99ff704d61/video.mp4)

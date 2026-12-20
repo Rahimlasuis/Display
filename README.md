@@ -30,3 +30,16 @@ You can click on this link to try the stimulation yourself.<br>
 https://wokwi.com/projects/479857786576431105
 
 They are 4 buttons in total. one for Y or N., one for shapes, one for arrows and the last one for Dice options incase you want to play a dice game and don't actually have a dice lol.
+
+<h1>Uses</h1>
+For Making Random decisions.
+Yes or No (True or False decisions). <br>
+When you are on the road and have no idea where to go you can get a random direction by clicking the direction button. (remember that you will probably get lost.)
+And also To play Dice related games without having an actual dice.
+
+
+<img width="1845" height="2045" alt="git" src="https://github.com/user-attachments/assets/4920f515-28c9-45d1-ab39-c95ce91e3924" />
+
+
+I also worked on a 3d model enclosure using onshape. Here is a screenshot. The files would be in this repo as well inside a 3d model folder
+<img width="2075" height="2155" alt="3d model" src="https://github.com/user-attachments/assets/fd9beb3f-536b-4c71-98ef-ec161647713a" />

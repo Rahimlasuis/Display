@@ -43,3 +43,14 @@ And also To play Dice related games without having an actual dice.
 
 I also worked on a 3d model enclosure using onshape. Here is a screenshot. The files would be in this repo as well inside a 3d model folder
 <img width="2075" height="2155" alt="3d model" src="https://github.com/user-attachments/assets/fd9beb3f-536b-4c71-98ef-ec161647713a" />
+
+
+Here is a link to the complete onshape assemble including the enclosure itself, and also a 3d model of the components, {the arduino, the 8*8 led matrix and the 4 buttons}
+
+https://cad.onshape.com/documents/a71cdd36ed82ffe2c8e1af8b/w/e2d0c2f6616bbbf5d95f80c9/e/235595888b85be2e7a44b016
+
+
+Here is an image of the complete assemble, A file of the complete assemble would also be provided in the repo.
+
+<img width="1361" height="1002" alt="complete_assemble" src="https://github.com/user-attachments/assets/fda7b1a5-f966-4598-a03d-c2403fd95e26" />
+

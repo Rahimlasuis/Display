@@ -50,7 +50,8 @@ Here is a link to the complete onshape assemble including the enclosure itself, 
 https://cad.onshape.com/documents/a71cdd36ed82ffe2c8e1af8b/w/e2d0c2f6616bbbf5d95f80c9/e/235595888b85be2e7a44b016
 
 
-Here is an image of the complete assemble, A file of the complete assemble would also be provided in the repo.
+Here is an image of the complete assemble, A file of the complete assemble would also be provided in the repo. In 3d model saved as assemble.step and assemble.stl
+
 
 <img width="1361" height="1002" alt="complete_assemble" src="https://github.com/user-attachments/assets/fda7b1a5-f966-4598-a03d-c2403fd95e26" />
 
